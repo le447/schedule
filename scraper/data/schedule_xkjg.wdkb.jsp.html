@@ -1,0 +1,308 @@
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+	<head>
+		<title></title>
+		<meta http-equiv="Content-Language" content="zh-cn" />
+		<meta http-equiv="Content-Type" content="text/html; charset=GBK" />
+		<link rel="stylesheet" href="../css/Form.css" type="text/css" />
+		<link rel="stylesheet" href="../css/FormPlus.css" type="text/css" />
+
+		<script type="text/javascript" src='../js/Form.js'></script>
+		<script type="text/javascript" src='../js/Ref_DropList.js'></script>
+		<script type="text/javascript" src='../js/Common.js'></script>
+		<script type="text/javascript" src='../js/Validate.js'></script>
+		<script type="text/javascript" src='../js/NumberSelector.js'></script>
+		<script type="text/JavaScript" src='../js/Window.js'></script>
+		
+		<script type="text/javascript" src="../custom/js/SetRootPath.jsp"></script>
+		<script type="text/javascript" src="../custom/js/jquery.js"></script>
+		<script type="text/javascript" src="../custom/js/jkingo.js"></script>
+		<script type="text/javascript" src="../custom/js/jwutil.js"></script>
+		<script type="text/javascript" src="../custom/js/jquery.base64.js"></script>
+		
+		<object id="LODOP_OB" classid="clsid:2105C259-1E0C-4534-8141-A753534CB4CA" style="display: none;" width=0 height=0>
+			<embed id="LODOP_EM" type="application/x-print-lodop" style="display: none;" width=0 height=0></embed>
+		</object>
+				
+		<script type="text/javascript">
+			
+			//var frmaction = "xkjg.ckdgxsxdkchj_data.jsp";
+			var frmaction = "xkjg.ckdgxsxdkchj_data.jsp";
+			var frmtarget = "frmReport";
+			var pageTitle = "学生个人课表";
+			
+			function MyWinOnLoad(){
+				SetHtmlTitle(pageTitle,"2");
+				if("10475"==G_SCHOOL_CODE){
+					mrlb10475();
+				}
+                if(G_SCHOOL_CODE=="12824"){//遵义职业技术学院
+                    $("btnOut").style.display="none";
+                }
+	 			jwutil.setYearTerm("xn|xn1|xq|_xq",initPage);
+			}
+			function initPage(){
+				var xnxq_init=$("xn").value+"-"+$("xq").value;
+				$("xn").value="";
+			    $("xq").value="";
+				kutil.loadDropList4Single({selId:"xnxq", cbName: "StMsXnxqDxDesc", initValue:xnxq_init, selNull:false,callback:xnxqCallBack});
+			}
+			function xnxqCallBack(){
+				var xnxq=$("xnxq").value;
+				var xn="";
+				var xq="";
+				if(xnxq!=""){
+					$("xn").value=$("xnxq").value.split("-")[0];
+					$("xq").value=$("xnxq").value.split("-")[1];
+					xn=$("xn").value;
+					xq=$("xq").value;
+				}
+				doQuery();
+			}
+			function callback4Xnxq() {
+			}
+			function DoSubmit(theobj){
+				var theid=theobj.id;
+				switch(theid){
+		    		case "btnQry" :
+		    			doQuery();
+		    			break;
+					case "btnOut":
+						doExport();
+						
+						break;
+					case "btnPrt":
+						doPrint();
+						break;		    			
+		    	}
+			}			
+				
+			function doQuery(){
+				if($("xh").value==""){
+					kutil.showTip("请输入学号！");
+					return ;
+				}
+				frmaction=$("cxfs_lb").checked?"../wsxk/xkjg.ckdgxsxdkchj_data10319.jsp":"../student/wsxk.xskcb10319.jsp";
+			    if($("cxfs_lb").checked){
+			        $("btnPrt").style.display="";
+			    }else{
+			        $("btnPrt").style.display="none";
+			    }
+				
+				var strURL = getRequestParams(frmaction);
+				//$("ActionForm").action =strURL;
+				//$("ActionForm").submit();
+				j$("#frmReport").attr("src", strURL);
+			}			
+			
+			//导出
+			function doExport(){
+				var frmaction=$("cxfs_lb").checked?"../wsxk/xkjg.ckdgxsxdkchj_data_exp10319.jsp":"../student/wsxk.xskcb_excel10319.jsp";
+				var strURL = getRequestParams(frmaction);
+				j$("#frmReport").attr("src", strURL);
+			}
+			
+			function doPrint2() {
+				var strURL = getRequestParams(frmaction);
+				var strTaskName = pageTitle;
+				var intOrient = 2;
+				var strPageName = "A4";
+				kutil.preview(strURL, strTaskName, intOrient, strPageName);			
+			}
+			function doPrint(){
+				var strTaskName = pageTitle;
+				var intOrient = 2;
+				var strPageName = "A4";	
+				kutil.preview("frm:frmReport", strTaskName, intOrient, strPageName);
+			}
+			/**
+			 *  组织检索、导出出或打印报表的URL参数
+			 *  pageURL - 页面文件
+			 */
+			function getRequestParams(pageURL) {
+				//var params = j$("#ActionForm").serialize();
+				var params = "xn="+j$("#xn").val() + "&xq="+j$("#xq").val() + "&xh=" + j$("#xh").val();
+				var base64 = j$.base64.encode(params);
+				var strURL = pageURL + "?params=" + base64;
+				return strURL;
+			}					
+			
+			// 学号输入栏按回车查询
+			function kdQuery() {
+				if (window.event.keyCode == 13) {
+					//j$("#btnQry").triggerHandler("click");
+					j$("#btnQry").focus();
+				}
+			}
+			var xhsmap=new KMap();
+			var xhs="";
+			function  getXhs(obj){
+				var id=obj.value;
+				if(obj.checked){
+					var val=window.frames["frmReport"].document.getElementById(id+"_kcdm").innerHTML;
+					xhsmap.put(id,val);
+				}else{
+					xhsmap.remove(id,val);
+				}
+				var resultArray=xhsmap.values();
+				var results="";
+				for(var i=0;i<xhsmap.size();i++){
+					if(i==0){
+						results+=resultArray[i];
+					}
+					else{
+						results+=","+resultArray[i];
+					}
+				}
+				xhs=results;
+				return xhs;
+				//xhs.push("aa",window.frames["frmReport"].document.getElementById(id+"_xtxh").innerHTML);
+			}
+			function getSelectValus(name,frm,fgf){
+				var kjs=window.frames["frmReport"].document.getElementsByTagName("input");
+				var results="";
+				for(var i=0;i<kjs.length;i++){
+					if(kjs[i].type=="checkbox"&&kjs[i].checked){
+						var id=kjs[i].value;
+						var _document=document.getElementById(frm).contentWindow.document;
+						if(Trim(results)==""){
+							results=_document.getElementById(id+name).innerHTML;
+						}else{
+							results+=fgf+_document.getElementById(id+name).innerHTML;
+						}
+					}
+				}
+				if(""!=Trim(results)){
+					return results;
+				}else{
+					return "";
+				}
+			}
+			function delteXs(){
+				var xhs=getSelectValus("_xtxh","frmReport",",");
+				var kcdm=getSelectValus("_kcdm","frmReport",",");
+				var skbjdm=getSelectValus("_skbjdm","frmReport",",");
+				var xk_status=getSelectValus("_xk_status_m","frmReport",",");
+				if(xhs!=""&&xhs!=undefined){
+					if(confirm("确定要删除选中的课程？")){
+				        var url="../AdjustElectiveStudentForOucAction.do";
+						var params="kcdm="+kcdm+"&xn="+$("xn").value+"&xq_m="+$("xq").value+"&hidOption=deleteStudentByxh&xk_status="+xk_status
+						+"&xhs="+xhs+"&skbjdm="+skbjdm;
+						kutil.doAjax(url,params,callback);
+					}
+				}else{
+					alert("请先选择要取消选课的学生！");
+				}
+			}
+			function callback(response){
+				var data=JSON.parse(response);
+				var message=data.message;
+				kutil.showTip(message);
+				doQuery();
+			}
+			var pop=null;
+			function cxxsxx(){
+				var _json = {"_title":"查询学生"};
+    		  	_json._width = "460px"; //"770px";
+    			_json._height = "270px"; //"406px";
+    			_json._isMove = true;
+  				pop = new CKWindow(_json);
+  				var xn = $id("xn").val();
+  				var xq_m = $id("xq").val();
+				pop.setSrc("xkjg.axscxxkkc_xsxx.jsp?xn="+$("xn").value+"&xq_m="+$("xq").value,"460px","100%");
+  				pop.openWindow(_json)
+			}
+			function close(){
+				pop.closeWindow();
+			}
+			
+			function addSkbjdm(obj){
+				if(Trim($("xh").value)==""){
+					alert("学号不能为空！");
+					return;
+				}
+				var _json = {"_title":"添加学生到上课班级"};
+    		  	_json._width = "460px"; //"770px";
+    			_json._height = "270px"; //"406px";
+    			_json._isMove = true;
+  				pop = new CKWindow(_json);
+  				
+  				var xn = $id("xn").val();
+  				var xq_m = $id("xq").val();
+  				//var params = "xn=" + xn + "&xq_m=" + xq_m + "&skbjdm=" + skbjdm + "&kcmk=03&operation=modify";
+				pop.setSrc("xkcl.tjxsdskbj.html","98%","100%");
+  				pop.openWindow(_json)
+			}
+			function close(){
+				if (pop) 
+					pop.closeWindow();
+			}
+			function getStudentInfo(yhxhxm,xh){
+				$("xh").value=xh;
+				$("yhxhxm").value=yhxhxm;
+				close();
+			}
+			//默认列表
+			function mrlb10475(){
+				$("cxfs_lb").checked=true;
+				$("cxfs_ewb").checked=false;
+			}
+		</script>
+	</head>
+	<body onload="KAF_WinOnLoad(this)">
+		<div id="thePageArea">
+			<table border=0 width="100%" height="100%" align="center">
+				<tbody>
+					<tr>
+						<td  align="center" >
+							<form method="post" id="ActionForm" action="" target="frmReport">
+								<div id="theOptArea">
+									<div id="divTitle"></div>
+									<div id="divTip"></div>
+									<div id="divButton">
+										<input type="hidden" id="xn" name="xn" />
+										<input type="hidden" id="xn1" name="xn1" />
+										<input type="hidden" id="_xq" name="_xq" />
+										<input type="hidden" id="xq" name="xq" />	
+										<input type="hidden" id="xh" name="xh" value="202400012863"/>	
+										<input type="hidden" name="btnSubmit" id="btnQry" value="检索" class="button" onclick="return DoSubmit(this);" />
+										<input type="button" name="btnSubmit" id="btnOut" value="导出" class="button" onclick="return DoSubmit(this);" />
+										<input type="button" name="btnSubmit" id="btnPrt" value="打印" style="display:none" class="button" onclick="return DoSubmit(this);" />
+									</div>
+									<div id="divLine"></div>
+									<div id="theSearchArea">
+										<table width="98%">
+											<tr>
+												<td>
+													学年学期
+													<select id="xnxq" name="xnxq" style="width: 160px;" onchange="jwutil.changeXnxq(this,'xn','xq',callback4Xnxq);doQuery();">
+													</select>
+													&ensp;&ensp;<input type="radio" id="cxfs_lb" name="cxfs" onclick="doQuery();"/><label for="cxfs_lb">列表</label>
+													&ensp;<input type="radio" id="cxfs_ewb" name="cxfs" checked onclick="doQuery();"/><label for="cxfs_ewb">二维表</label>
+												</td>
+												<td style="width: 400px"></td>
+											</tr>
+										</table>
+									</div>
+								</div>
+							</form>
+						</td>
+					</tr>
+					<tr>
+						<td style='width:100%;height:100%;'align="center">
+							<div id="theRptArea">
+								<iframe name="frmReport" height="100%" width="100%" id="frmReport" frameborder="0"></iframe>
+							</div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+	</body>
+</html>
+

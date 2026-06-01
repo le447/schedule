@@ -1,0 +1,16 @@
+# 敏感配置 - 不要提交！
+scraper/config.yaml
+scraper/data/session.pkl
+scraper/data/captcha_debug/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 临时文件
+*.log
+.DS_Store
+Thumbs.db

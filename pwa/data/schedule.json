@@ -1,0 +1,693 @@
+{
+  "metadata": {
+    "semester": "2025-2026学年第二学期",
+    "student_name": "",
+    "last_updated": "2026-06-01T13:24:17",
+    "week_start": "2026-02-24"
+  },
+  "courses": [
+    {
+      "day": 1,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "影视戏剧创作思潮",
+      "teacher": "黄忠顺",
+      "location": "百川楼201",
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "day": 1,
+      "start_period": 5,
+      "end_period": 6,
+      "name": "戏剧创作工坊",
+      "teacher": "边佳琪",
+      "location": "百川楼205",
+      "weeks": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "day": 1,
+      "start_period": 5,
+      "end_period": 6,
+      "name": "戏剧创作工坊",
+      "teacher": "边佳琪",
+      "location": "创客长廊G4栋102-103 肇庆市家庭教育指导服务中心",
+      "weeks": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "day": 1,
+      "start_period": 5,
+      "end_period": 6,
+      "name": "戏剧创作工坊",
+      "teacher": "莫逸帆",
+      "location": "百川楼203",
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "day": 1,
+      "start_period": 5,
+      "end_period": 6,
+      "name": "戏剧创作工坊",
+      "teacher": "莫逸帆",
+      "location": "创客长廊G4栋102-103 肇庆市家庭教育指导服务中心",
+      "weeks": [
+        7,
+        8,
+        9,
+        11,
+        18
+      ]
+    },
+    {
+      "day": 1,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体用户行为与心理",
+      "teacher": "罗火珍",
+      "location": "百川楼404",
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "day": 1,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体用户行为与心理",
+      "teacher": "罗火珍",
+      "location": "百川楼404",
+      "weeks": [
+        17,
+        18
+      ]
+    },
+    {
+      "day": 2,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "融媒内容生产专项训练",
+      "teacher": "庄文涛",
+      "location": "博学楼209 网络舆情实训室(1)",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 2,
+      "start_period": 7,
+      "end_period": 8,
+      "name": "数字音频应用技术",
+      "teacher": "叶树浓",
+      "location": "博学楼310 新媒体编辑室(9)",
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16
+      ]
+    },
+    {
+      "day": 2,
+      "start_period": 7,
+      "end_period": 8,
+      "name": "数字音频应用技术",
+      "teacher": "叶树浓",
+      "location": "图书馆二楼 融媒体实训中心",
+      "weeks": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "day": 2,
+      "start_period": 7,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "庄文涛",
+      "location": "百川楼201",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 2,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "融媒内容生产专项训练",
+      "teacher": "庄文涛",
+      "location": "百川楼201",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "网络舆情报告写作",
+      "teacher": "张妙影",
+      "location": "博学楼303 新媒体编辑室（5）",
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "网络舆情报告写作",
+      "teacher": "张妙影",
+      "location": "博学楼303 新媒体编辑室（5）",
+      "weeks": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "网络舆情报告写作",
+      "teacher": "李琳",
+      "location": "博学楼303 新媒体编辑室（5）",
+      "weeks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 7,
+      "end_period": 8,
+      "name": "形势与政策（二）",
+      "teacher": "陈益华",
+      "location": "信义楼206",
+      "weeks": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "吕卓然",
+      "location": "百川楼403",
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "吕卓然",
+      "location": "博学楼301 新媒体编辑室（3）",
+      "weeks": [
+        15,
+        16
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "吕卓然",
+      "location": "图书馆二楼 融媒体实训中心",
+      "weeks": [
+        5,
+        6
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "陈伟标",
+      "location": "图书馆二楼 融媒体实训中心",
+      "weeks": [
+        7,
+        8
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "陈伟标",
+      "location": "博学楼301 新媒体编辑室（3）",
+      "weeks": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "day": 3,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 1,
+      "end_period": 4,
+      "name": "融媒内容生产专项训练",
+      "teacher": "庄文涛",
+      "location": "博学楼209 网络舆情实训室(1)",
+      "weeks": [
+        18
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 1,
+      "end_period": 4,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "网络舆情报告写作",
+      "teacher": "张妙影",
+      "location": "博学楼209 网络舆情实训室(1)",
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "网络舆情报告写作",
+      "teacher": "张妙影",
+      "location": "博学楼209 网络舆情实训室(1)",
+      "weeks": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "网络舆情报告写作",
+      "teacher": "李琳",
+      "location": "博学楼303 新媒体编辑室（5）",
+      "weeks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 5,
+      "end_period": 6,
+      "name": "非线性编辑（二）",
+      "teacher": "康云清",
+      "location": "博学楼301 新媒体编辑室（3）",
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "庄文涛",
+      "location": "博学楼209 网络舆情实训室(1)",
+      "weeks": [
+        18
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "庄文涛",
+      "location": "博学楼209 网络舆情实训室(1)",
+      "weeks": [
+        18
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "吕卓然",
+      "location": "百川楼403",
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "吕卓然",
+      "location": "博学楼301 新媒体编辑室（3）",
+      "weeks": [
+        15,
+        16
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "吕卓然",
+      "location": "图书馆二楼 融媒体实训中心",
+      "weeks": [
+        5,
+        6
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "陈伟标",
+      "location": "博学楼301 新媒体编辑室（3）",
+      "weeks": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "陈伟标",
+      "location": "图书馆二楼 融媒体实训中心",
+      "weeks": [
+        7,
+        8
+      ]
+    },
+    {
+      "day": 4,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 5,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "创意写作",
+      "teacher": "唐熙",
+      "location": "海纳楼402",
+      "weeks": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        11,
+        17,
+        18
+      ]
+    },
+    {
+      "day": 5,
+      "start_period": 3,
+      "end_period": 4,
+      "name": "创意写作",
+      "teacher": "唐熙",
+      "location": "校内室外实训场11",
+      "weeks": [
+        4,
+        5,
+        7,
+        10,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "day": 5,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实训基地3",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 5,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实训基地3",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 5,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "新媒体运营",
+      "teacher": "陈伟标",
+      "location": "博学楼301 新媒体编辑室（3）",
+      "weeks": [
+        10
+      ]
+    },
+    {
+      "day": 6,
+      "start_period": 1,
+      "end_period": 4,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地5",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 6,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实训基地3",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 6,
+      "start_period": 5,
+      "end_period": 8,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实训基地3",
+      "weeks": [
+        17
+      ]
+    },
+    {
+      "day": 6,
+      "start_period": 9,
+      "end_period": 10,
+      "name": "融媒内容生产专项训练",
+      "teacher": "孔凡湛",
+      "location": "校外实习基地2",
+      "weeks": [
+        17
+      ]
+    }
+  ]
+}
